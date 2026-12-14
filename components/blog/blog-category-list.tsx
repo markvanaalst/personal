@@ -1,64 +1,49 @@
 import Link from 'next/link';
-import { Card, CardContent, CardHeader, } from '@/components/ui/card';
 import { getBlogCategoriesWithPostCount } from '@/lib/blog';
-import { Button } from "@/components/ui/button"
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuGroup,
-  DropdownMenuItem,
-  DropdownMenuLabel,
-  DropdownMenuSeparator,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu"
+import { cn } from '@/lib/utils';
+
 interface BlogCategoryListProps {
+  /** Slug of the category being viewed; omit on the all-posts page. */
+  activeSlug?: string;
   className?: string;
 }
 
-export async function BlogCategoryList({ className }: BlogCategoryListProps) {
-  const categoriesWithCount = await getBlogCategoriesWithPostCount();
+export async function BlogCategoryList({ activeSlug, className }: BlogCategoryListProps) {
+  const categories = (await getBlogCategoriesWithPostCount()).filter((category) => category.postCount > 0);
 
+  if (categories.length === 0) return null;
 
-  if (categoriesWithCount.length === 0) {
-    return (
-      <div className="text-center py-12">
-        <p className="text-muted-foreground">No blog categories found.</p>
-      </div>
-    );
-  }
+  const links = [
+    { href: '/blog', name: 'All', count: undefined, active: !activeSlug },
+    ...categories.map((category) => ({
+      href: `/blog/category/${category.slug}`,
+      name: category.name,
+      count: category.postCount,
+      active: category.slug === activeSlug,
+    })),
+  ];
 
   return (
-    <>
-      <Card className={`hidden lg:w-1/4 lg:sticky h-full lg:top-16 px-4 py-6 ${className}`}>
-        <CardHeader>
-          <h3 className="text-lg font-semibold">Categories</h3>
-        </CardHeader>
-        <CardContent className="flex flex-col gap-4">
-          {categoriesWithCount.map((category) => (
+    <nav aria-label="Categories" className={className}>
+      <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+        {links.map((link) => (
+          <li key={link.href}>
             <Link
-              key={category.slug}
-              href={`/blog/category/${category.slug}`}
+              href={link.href}
+              aria-current={link.active ? 'page' : undefined}
+              className={cn(
+                'inline-flex items-baseline gap-1.5 underline-offset-4 transition-colors hover:text-foreground hover:underline',
+                link.active ? 'text-foreground' : 'text-muted-foreground',
+              )}
             >
-              {category.name} ({category.postCount})
+              {link.name}
+              {link.count !== undefined && (
+                <span className="font-mono text-xs tabular-nums text-muted-foreground">{link.count}</span>
+              )}
             </Link>
-          ))}
-
-        </CardContent>
-      </Card>
-      <DropdownMenu>
-        <DropdownMenuTrigger asChild className="lg:hidden w-full">
-          <Button variant="outline">Categories</Button>
-        </DropdownMenuTrigger>
-        <DropdownMenuContent>
-          {categoriesWithCount.map((category) => (
-            <DropdownMenuItem key={category.slug} asChild>
-              <Link href={`/blog/category/${category.slug}`}>
-                {category.name} ({category.postCount})
-              </Link>
-            </DropdownMenuItem>
-          ))}
-        </DropdownMenuContent>
-      </DropdownMenu>
-    </>
+          </li>
+        ))}
+      </ul>
+    </nav>
   );
 }

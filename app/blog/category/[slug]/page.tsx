@@ -1,5 +1,8 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { IconArrowLeft } from '@tabler/icons-react';
+import { contentColumn } from '@/lib/site';
 import { blogCategories, getBlogPostsByCategory } from '@/lib/blog';
 import { BlogList } from '@/components/blog/blog-list';
 import { BlogCategoryList } from '@/components/blog/blog-category-list';
@@ -11,6 +14,9 @@ interface CategoryPageProps {
     slug: string;
   }>;
 }
+
+// Unknown categories get a real 404 instead of a streamed not-found page with status 200.
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   return blogCategories.map((category) => ({
@@ -49,7 +55,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const posts = await getBlogPostsByCategory(slug);
 
   return (
-    <main className="max-w-6xl px-4 py-8 mx-auto flex justify-center items-stretch gap-6 lg:py-16 flex-col">
+    <main className={contentColumn}>
       <JsonLd
         data={breadcrumbSchema([
           { name: 'Home', path: '/' },
@@ -58,24 +64,28 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         ])}
       />
 
-
-      <div className="w-full flex-1 items-center justify-between">
-        <h1 className="text-4xl font-bold mb-2">{category.name}</h1>
-        <p className="text-muted-foreground mb-2">{category.description}</p>
-        <p className="text-sm text-muted-foreground">
+      <header className="flex flex-col gap-6 border-b border-border pt-24 pb-10">
+        <Link
+          href="/blog"
+          className="inline-flex w-fit items-center gap-2 font-mono text-[13px] text-muted-foreground transition-colors hover:text-foreground"
+        >
+          <IconArrowLeft className="size-3.5" aria-hidden="true" />
+          ALL WRITINGS
+        </Link>
+        <h1 className="text-[clamp(36px,6vw,56px)] leading-[1.1] font-light tracking-[-0.025em] text-balance">
+          {category.name}
+        </h1>
+        {category.description && (
+          <p className="max-w-[640px] text-xl leading-relaxed text-pretty text-muted-foreground">{category.description}</p>
+        )}
+        <p className="font-mono text-xs text-muted-foreground uppercase">
           {posts.length} {posts.length === 1 ? 'post' : 'posts'}
         </p>
-      </div>
+        <BlogCategoryList activeSlug={category.slug} className="pt-2" />
+      </header>
 
-      <div className="w-full flex flex-col lg:flex-row items-start gap-6">
-        <BlogCategoryList className="sticky top-40" />
-
-        <div className="w-full lg:w-3/4 text-md relative">
-
-          <div className="container mx-auto ">
-            <BlogList posts={posts} />
-          </div>
-        </div>
+      <div className="pt-12">
+        <BlogList posts={posts} />
       </div>
     </main>
   );
