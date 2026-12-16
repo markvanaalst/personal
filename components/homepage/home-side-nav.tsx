@@ -1,41 +1,24 @@
-"use client"
+import Link from "next/link"
+import settings from "@/content/settings.json"
+import { fromHomeTransition } from "@/lib/transitions"
 
-import { cn } from "@/lib/utils"
-
-interface HomeSideNavProps {
-  activeSection: string
-  sections: string[]
-  onNavigate: (section: string) => void
-}
-
-export function HomeSideNav({ activeSection, sections, onNavigate }: HomeSideNavProps) {
+/** The navbar is hidden on the homepage, so these links take its place: a row above the content, or a column beside it on wide screens. */
+export function HomeSideNav() {
   return (
-    <nav className="fixed top-1/2 left-4 z-10 flex -translate-y-1/2 flex-col gap-5">
-      {sections.map((section) => {
-        const isActive = activeSection === section
-
-        return (
-          <button
-            key={section}
-            type="button"
-            onClick={() => onNavigate(section)}
-            aria-label={`Navigate to ${section}`}
-            aria-current={isActive ? "true" : undefined}
-            className={cn(
-              "flex cursor-pointer items-center gap-3 p-1 font-mono text-[13px] tracking-[0.04em] uppercase transition-colors hover:text-foreground",
-              isActive ? "text-foreground" : "text-muted-foreground",
-            )}
-          >
-            <span
-              className={cn(
-                "size-2.5 rounded-full border border-muted-foreground transition-colors duration-300",
-                isActive ? "bg-foreground" : "bg-transparent",
-              )}
-            />
-            <span className="hidden min-[1200px]:inline">{section}</span>
-          </button>
-        )
-      })}
+    <nav
+      aria-label="Main"
+      className="-ml-1 flex gap-5 min-[75rem]:absolute min-[75rem]:top-1/2 min-[75rem]:right-full min-[75rem]:mr-12 min-[75rem]:-translate-y-1/2 min-[75rem]:flex-col"
+    >
+      {settings.topNavbar.map((link) => (
+        <Link
+          key={link.href}
+          href={link.href}
+          transitionTypes={[fromHomeTransition]}
+          className="p-1 font-mono text-[13px] tracking-[0.04em] text-muted-foreground uppercase transition-colors hover:text-foreground"
+        >
+          {link.label}
+        </Link>
+      ))}
     </nav>
   )
 }

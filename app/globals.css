@@ -161,23 +161,6 @@
   }
 }
 
-@layer utilities {
-  .animate-fade-in-up {
-    animation: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-  }
-
-  @keyframes fade-in-up {
-    from {
-      opacity: 0;
-      transform: translateY(24px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-}
-
 /* Page transition when leaving the homepage (see app/template.tsx) — skipped when the user prefers reduced motion. */
 /* React starts a view transition on every navigation; keep the browser's default whole-page cross-fade off so only the boundaries below animate. */
 ::view-transition-old(root),
