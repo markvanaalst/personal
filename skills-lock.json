@@ -1,25 +1,32 @@
 {
-  "version": 1,
   "skills": {
     "deploy-to-vercel": {
+      "computedHash": "18a7fec359bb9eeec22d65757120c6c9dd833dd9cd579e9e68cb632ceebc55dd",
       "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
-      "computedHash": "3a0481591523c55ecfe2569b6b28b2dcbfa3742367667697219d29170981ad53"
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "a328db604d6a90b52baf19e1a9258dd468e479c1",
+      "computedHash": "0634d05b0db7b63057386f22005717c2a4757426b2e719817d6092c738cb6cd2",
+      "skillPath": ".claude/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
     },
     "vercel-composition-patterns": {
+      "computedHash": "",
       "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
-      "computedHash": "10eb4ec94577b79ae98c63ce3e7f35f8a6a06436a4011bff083b397de6960eeb"
+      "sourceType": "github"
     },
     "vercel-react-best-practices": {
+      "computedHash": "",
       "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
-      "computedHash": "ff602214356ac15c65aa8702aff5a2aedaf958d66d301e3279f1dfeaf18c94e9"
+      "sourceType": "github"
     },
     "web-design-guidelines": {
+      "computedHash": "4f68ae07187fb0d1fb78c88b503d089da4cf5a9d9625d1f2e425b1590bf96d92",
       "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
-      "computedHash": "d8e7d3afe37dcc8a97b99ffb5afdb4d0919ae0092ea8b68f44eb201f035e33ac"
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect } from 'react';
+import { Button } from '@/components/ui/button';
+import { StatusPage } from '@/components/shared/status-page';
 
 export default function GlobalError({
   error,
@@ -14,20 +16,10 @@ export default function GlobalError({
   }, [error]);
 
   return (
-    <div className="container mx-auto px-4 py-20">
-      <div className="max-w-2xl mx-auto text-center space-y-4">
-        <h1 className="text-3xl font-bold">Something went wrong</h1>
-        <p className="text-muted-foreground">
-          An unexpected error occurred. Try again to recover.
-        </p>
-        <button
-          type="button"
-          onClick={reset}
-          className="inline-flex items-center rounded-md border px-4 py-2 text-sm font-medium hover:bg-accent"
-        >
-          Try again
-        </button>
-      </div>
-    </div>
+    <StatusPage label="Error" title="Something went wrong" message="An unexpected error occurred. Try again to recover.">
+      <Button type="button" variant="outline" onClick={reset} className="w-fit">
+        Try again
+      </Button>
+    </StatusPage>
   );
 }

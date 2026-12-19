@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T21:24:10.879Z",
+  "title": "Design System: Mark van Aalst",
+  "extensions": {
+    "colorMeta": {
+      "notebook-paper": {
+        "role": "neutral",
+        "displayName": "Notebook Paper",
+        "canonical": "#F9F0E1",
+        "tonalRamp": [
+          "#0D0B08",
+          "#28251F",
+          "#464139",
+          "#676055",
+          "#898175",
+          "#AAA49A",
+          "#CDC8C1",
+          "#F1EEE9"
+        ]
+      },
+      "fountain-ink": {
+        "role": "neutral",
+        "displayName": "Fountain Ink",
+        "canonical": "#04151F",
+        "tonalRamp": [
+          "#070C0F",
+          "#1D262C",
+          "#37444D",
+          "#52646F",
+          "#728591",
+          "#98A8B2",
+          "#BFCBD3",
+          "#E8F0F5"
+        ]
+      },
+      "ember": {
+        "role": "primary",
+        "displayName": "Ember",
+        "canonical": "#C44900",
+        "tonalRamp": [
+          "#1E0100",
+          "#470F00",
+          "#742300",
+          "#A53800",
+          "#CC5C2C",
+          "#E58A65",
+          "#FDB69A",
+          "#FFE2D0"
+        ]
+      },
+      "ember-paper": {
+        "role": "primary",
+        "displayName": "Ember Paper",
+        "canonical": "#FFF8EC",
+        "tonalRamp": [
+          "#0C0B08",
+          "#272520",
+          "#45413B",
+          "#666057",
+          "#878278",
+          "#A9A49C",
+          "#CCC9C2",
+          "#F0EEEA"
+        ]
+      },
+      "kraft-sand": {
+        "role": "neutral",
+        "displayName": "Kraft Sand",
+        "canonical": "#EFD6AC",
+        "tonalRamp": [
+          "#100A03",
+          "#2D2312",
+          "#4E4026",
+          "#725E3C",
+          "#947F5C",
+          "#B4A386",
+          "#D4C7B2",
+          "#F6EDDF"
+        ]
+      },
+      "ruled-line": {
+        "role": "neutral",
+        "displayName": "Ruled Line",
+        "canonical": "#E6CFA6",
+        "tonalRamp": [
+          "#100A03",
+          "#2D2412",
+          "#4E4027",
+          "#715E3D",
+          "#93805D",
+          "#B3A387",
+          "#D4C8B2",
+          "#F6EDDF"
+        ]
+      },
+      "plum-pencil": {
+        "role": "neutral",
+        "displayName": "Plum Pencil",
+        "canonical": "#432534",
+        "tonalRamp": [
+          "#11080C",
+          "#2F2027",
+          "#513A45",
+          "#765765",
+          "#987787",
+          "#B89CA9",
+          "#D8C2CC",
+          "#F8EAF0"
+        ]
+      },
+      "deep-verdigris": {
+        "role": "neutral",
+        "displayName": "Deep Verdigris",
+        "canonical": "#183A37",
+        "tonalRamp": [
+          "#050D0C",
+          "#192927",
+          "#304745",
+          "#496865",
+          "#6A8A86",
+          "#91ABA8",
+          "#BACECB",
+          "#E5F2F0"
+        ]
+      },
+      "rust-ink": {
+        "role": "link",
+        "displayName": "Rust Ink",
+        "canonical": "#A83E00",
+        "tonalRamp": [
+          "#1C0300",
+          "#431300",
+          "#6F2804",
+          "#9E4011",
+          "#C56239",
+          "#DF8E6D",
+          "#F7B8A0",
+          "#FFE4D3"
+        ]
+      },
+      "brass": {
+        "role": "neutral",
+        "displayName": "Brass",
+        "canonical": "#B89A6E",
+        "tonalRamp": [
+          "#110A02",
+          "#2F230F",
+          "#513E22",
+          "#765D37",
+          "#987E57",
+          "#B7A182",
+          "#D7C7AF",
+          "#F8EDDD"
+        ]
+      },
+      "faded-sand": {
+        "role": "neutral",
+        "displayName": "Faded Sand",
+        "canonical": "#B9A685",
+        "tonalRamp": [
+          "#0F0A04",
+          "#2C2416",
+          "#4C402C",
+          "#6F5F43",
+          "#908063",
+          "#B1A38C",
+          "#D2C8B6",
+          "#F5EEE2"
+        ]
+      },
+      "parchment-glow": {
+        "role": "neutral",
+        "displayName": "Parchment Glow",
+        "canonical": "#E2CDA8",
+        "tonalRamp": [
+          "#0F0A03",
+          "#2C2414",
+          "#4D402A",
+          "#6F5F41",
+          "#918061",
+          "#B2A38A",
+          "#D3C8B4",
+          "#F5EEE1"
+        ]
+      },
+      "lamplight-ember": {
+        "role": "link",
+        "displayName": "Lamplight Ember",
+        "canonical": "#E8742F",
+        "tonalRamp": [
+          "#1D0200",
+          "#451200",
+          "#712700",
+          "#A13E00",
+          "#C76123",
+          "#E18D61",
+          "#F9B898",
+          "#FFE4CE"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the homepage."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Article titles."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Homepage section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Intro lines and article excerpts."
+      },
+      "prose": {
+        "displayName": "Prose",
+        "purpose": "Article body at a 680px measure."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default UI and card text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Side navigation, status labels and date ranges."
+      },
+      "label-small": {
+        "displayName": "Label Small",
+        "purpose": "Section labels, card dates and read times."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift-hover",
+        "value": "0 10px 30px -12px rgb(0 0 0 / 0.15)",
+        "purpose": "Writing card on hover only."
+      },
+      {
+        "name": "knob",
+        "value": "0 1px 2px rgb(0 0 0 / 0.15)",
+        "purpose": "Theme switch knob."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entrances, the theme knob and page transitions."
+      },
+      {
+        "name": "ease-in-exit",
+        "value": "cubic-bezier(0.4, 0, 1, 1)",
+        "purpose": "Leaving the homepage."
+      },
+      {
+        "name": "fade-in-up",
+        "value": "800ms ease-out-expo, from translateY(24px) and opacity 0",
+        "purpose": "Homepage sections as they scroll into view."
+      },
+      {
+        "name": "home-exit",
+        "value": "300ms ease-in-exit, to translateY(-24px) scale(0.98) blur(4px) and opacity 0",
+        "purpose": "Homepage leaving during a view transition."
+      },
+      {
+        "name": "page-enter",
+        "value": "550ms ease-out-expo after 200ms, from translateY(24px) and opacity 0",
+        "purpose": "Page arriving from the homepage."
+      },
+      {
+        "name": "navbar-enter",
+        "value": "450ms ease-out-expo after 150ms, from translateY(-100%)",
+        "purpose": "Header sliding in when leaving the homepage."
+      },
+      {
+        "name": "hover-colour",
+        "value": "300ms",
+        "purpose": "Colour and border changes on hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "side-nav-labels",
+        "value": "1200px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Writing Card",
+      "kind": "card",
+      "refersTo": "writing-card",
+      "description": "Signature notebook entry linking to a post; lifts and nudges its arrow on hover.",
+      "html": "<a class=\"ds-writing-card\" href=\"#\"><div class=\"ds-writing-meta\"><span>Nov 2026</span><span>6 min read</span></div><h3 class=\"ds-writing-title\">Rebuilding a documentation platform for AI-assisted authoring</h3><p class=\"ds-writing-excerpt\">What changed when the docs pipeline had to serve both people and agents.</p><div class=\"ds-writing-more\"><span>Read more</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M13 18l6-6\"/><path d=\"M13 6l6 6\"/></svg></div></a>",
+      "css": ".ds-writing-card{--paper:#F9F0E1;--ink:#04151F;--ember:#C44900;--ember-paper:#FFF8EC;--sand:#EFD6AC;--line:#E6CFA6;--plum:#432534;--brass:#B89A6E;--rust:#A83E00;--serif:Merriweather,Georgia,serif;--mono:\"Geist Mono\",ui-monospace,monospace;display:flex;flex-direction:column;gap:16px;max-width:360px;padding:32px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font-family:var(--serif);text-decoration:none;transition:border-color .4s,box-shadow .4s}.ds-writing-card:hover{border-color:var(--brass);box-shadow:0 10px 30px -12px rgb(0 0 0/.15)}.ds-writing-card:focus-visible{outline:3px solid rgb(184 154 110/.5);outline-offset:2px}.ds-writing-card:active{border-color:var(--brass)}.ds-writing-meta{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;text-transform:uppercase;color:var(--plum)}.ds-writing-title{margin:0;font-size:20px;line-height:1.35;font-weight:500}.ds-writing-excerpt{margin:0;line-height:1.625;color:var(--plum)}.ds-writing-more{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--plum);transition:color .3s}.ds-writing-more svg{transition:transform .3s}.ds-writing-card:hover .ds-writing-more{color:var(--ink)}.ds-writing-card:hover .ds-writing-more svg{transform:translateX(4px)}"
+    },
+    {
+      "name": "Badge",
+      "kind": "chip",
+      "refersTo": "badge",
+      "description": "Ember pill for focus areas and article categories.",
+      "html": "<span class=\"ds-badge\">Developer experience</span>",
+      "css": ".ds-badge{--paper:#F9F0E1;--ink:#04151F;--ember:#C44900;--ember-paper:#FFF8EC;--sand:#EFD6AC;--line:#E6CFA6;--plum:#432534;--brass:#B89A6E;--rust:#A83E00;--serif:Merriweather,Georgia,serif;--mono:\"Geist Mono\",ui-monospace,monospace;display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:9999px;background:var(--ember);color:var(--ember-paper);font-family:var(--serif);font-size:12px;font-weight:500;white-space:nowrap}.ds-badge:hover{background:rgb(196 73 0/.8)}.ds-badge:focus-visible{outline:3px solid rgb(184 154 110/.5)}.ds-badge:active{background:var(--ember)}"
+    },
+    {
+      "name": "Section Label",
+      "kind": "custom",
+      "refersTo": "section-label",
+      "description": "Mono margin-note label centred between two ruled lines.",
+      "html": "<div class=\"ds-section-label\"><span class=\"ds-rule\"></span><h2>Skills</h2><span class=\"ds-rule\"></span></div>",
+      "css": ".ds-section-label{--paper:#F9F0E1;--ink:#04151F;--ember:#C44900;--ember-paper:#FFF8EC;--sand:#EFD6AC;--line:#E6CFA6;--plum:#432534;--brass:#B89A6E;--rust:#A83E00;--serif:Merriweather,Georgia,serif;--mono:\"Geist Mono\",ui-monospace,monospace;display:flex;align-items:center;gap:12px;max-width:480px}.ds-rule{flex:1;height:1px;background:var(--line)}.ds-section-label h2{margin:0;font-family:var(--mono);font-size:12px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--plum)}"
+    },
+    {
+      "name": "Read More Link",
+      "kind": "custom",
+      "refersTo": "prose-link",
+      "description": "Quiet text link with a trailing arrow that nudges on hover.",
+      "html": "<a class=\"ds-read-more\" href=\"#\">View all posts <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M13 18l6-6\"/><path d=\"M13 6l6 6\"/></svg></a>",
+      "css": ".ds-read-more{--paper:#F9F0E1;--ink:#04151F;--ember:#C44900;--ember-paper:#FFF8EC;--sand:#EFD6AC;--line:#E6CFA6;--plum:#432534;--brass:#B89A6E;--rust:#A83E00;--serif:Merriweather,Georgia,serif;--mono:\"Geist Mono\",ui-monospace,monospace;display:inline-flex;align-items:center;gap:8px;font-family:var(--serif);font-size:14px;color:var(--plum);text-decoration:none;text-underline-offset:4px;transition:color .3s}.ds-read-more svg{transition:transform .3s}.ds-read-more:hover{color:var(--ink);text-decoration:underline}.ds-read-more:hover svg{transform:translateX(4px)}.ds-read-more:focus-visible{outline:3px solid rgb(184 154 110/.5);outline-offset:2px}.ds-read-more:active{color:var(--ink)}"
+    },
+    {
+      "name": "Connect Tile",
+      "kind": "card",
+      "refersTo": "connect-tile",
+      "description": "Bordered link tile with an icon for social profiles.",
+      "html": "<a class=\"ds-connect-tile\" href=\"#\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 11v5\"/><path d=\"M8 8v.01\"/><path d=\"M12 16v-5\"/><path d=\"M16 16v-3a2 2 0 0 0-4 0\"/><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/></svg>LinkedIn</a>",
+      "css": ".ds-connect-tile{--paper:#F9F0E1;--ink:#04151F;--ember:#C44900;--ember-paper:#FFF8EC;--sand:#EFD6AC;--line:#E6CFA6;--plum:#432534;--brass:#B89A6E;--rust:#A83E00;--serif:Merriweather,Georgia,serif;--mono:\"Geist Mono\",ui-monospace,monospace;display:flex;align-items:center;gap:8px;width:160px;padding:16px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:16px;text-decoration:none;transition:border-color .3s}.ds-connect-tile:hover{border-color:var(--brass)}.ds-connect-tile:focus-visible{outline:3px solid rgb(184 154 110/.5);outline-offset:2px}.ds-connect-tile:active{border-color:var(--brass)}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "section-label",
+      "description": "Sticky translucent header with text links; active link in ink.",
+      "html": "<header class=\"ds-nav\"><strong class=\"ds-nav-mark\">Mark van Aalst</strong><nav><a href=\"#\" aria-current=\"page\">About</a><a href=\"#\">Blog</a><a href=\"#\">Resume</a></nav></header>",
+      "css": ".ds-nav{--paper:#F9F0E1;--ink:#04151F;--ember:#C44900;--ember-paper:#FFF8EC;--sand:#EFD6AC;--line:#E6CFA6;--plum:#432534;--brass:#B89A6E;--rust:#A83E00;--serif:Merriweather,Georgia,serif;--mono:\"Geist Mono\",ui-monospace,monospace;display:flex;align-items:center;gap:32px;height:64px;padding:0 24px;border-bottom:1px solid var(--line);background:rgb(249 240 225/.8);backdrop-filter:blur(10px);font-family:var(--serif)}.ds-nav-mark{font-weight:400;color:var(--ink)}.ds-nav nav{display:flex;gap:20px;font-size:14px}.ds-nav a{color:var(--plum);text-decoration:none;transition:color .15s}.ds-nav a:hover,.ds-nav a[aria-current=page]{color:var(--ink)}.ds-nav a:focus-visible{outline:3px solid rgb(184 154 110/.5);outline-offset:2px}.ds-nav a:active{color:var(--ink)}"
+    },
+    {
+      "name": "Theme Switch",
+      "kind": "custom",
+      "refersTo": "theme-switch",
+      "description": "Pill switch between light and dark themes with a sliding knob.",
+      "html": "<button class=\"ds-theme-switch\" role=\"switch\" aria-checked=\"false\" aria-label=\"Toggle between dark and light mode\"><span class=\"ds-knob\"></span></button>",
+      "css": ".ds-theme-switch{--paper:#F9F0E1;--ink:#04151F;--ember:#C44900;--ember-paper:#FFF8EC;--sand:#EFD6AC;--line:#E6CFA6;--plum:#432534;--brass:#B89A6E;--rust:#A83E00;--serif:Merriweather,Georgia,serif;--mono:\"Geist Mono\",ui-monospace,monospace;position:relative;width:58px;height:30px;padding:0;border:1px solid var(--line);border-radius:9999px;background:var(--sand);cursor:pointer}.ds-knob{position:absolute;top:2px;left:2px;width:24px;height:24px;border-radius:9999px;background:var(--paper);box-shadow:0 1px 2px rgb(0 0 0/.15);transition:left .3s cubic-bezier(0.16,1,0.3,1)}.ds-theme-switch[aria-checked=true] .ds-knob,.ds-theme-switch:active .ds-knob{left:30px}.ds-theme-switch:hover{border-color:var(--brass)}.ds-theme-switch:focus-visible{outline:3px solid rgb(184 154 110/.5);outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Engineer's Notebook",
+    "overview": "The site reads like the working notebook of someone who has built platforms for twenty years: warm paper, dark ink, one ember-orange pen for the things that matter, and small monospace notes in the margins. Nothing is there to impress at a glance. The confidence comes from restraint, a calm serif voice and the evidence laid out in order: roles held, platforms shipped, things written down.\n\nThe feeling is calm, warm and considered. Large headings are set light rather than bold, so they speak at a normal volume. Space is generous, with sections breathing across a full screen, and colour is almost entirely paper and ink, so the single ember accent carries meaning wherever it appears. Dark mode is the same notebook read at night: ink becomes the page, sand becomes the writing, and the ember stays the same.\n\nThis is not a SaaS landing page (no gradients, glow, oversized calls to action or hero illustrations) and not a dark hacker terminal (no neon on black, no code-as-decoration). The mono labels are margin notes, not a terminal.",
+    "keyCharacteristics": [
+      "Paper-and-ink palette with a single ember accent",
+      "Merriweather everywhere, light weight for large sizes",
+      "Geist Mono uppercase labels as margin notes",
+      "Flat surfaces held together by hairline ruled borders",
+      "Slow, eased motion that respects reduced-motion settings"
+    ],
+    "rules": [
+      {
+        "name": "The One Pen Rule",
+        "body": "Ember is the only saturated colour on the page. If something new needs emphasis, use weight, size or Fountain Ink before reaching for another hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Body Is Not the Ink Rule",
+        "body": "Article text uses its own prose colour (Deep Verdigris by day, Parchment Glow by night), slightly softer than headings, so long reads are easy on the eyes. Headings and UI stay Fountain Ink or Kraft Sand.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Headline Rule",
+        "body": "The larger the text, the lighter the weight. Display, headline and section sizes are always 300, never bold.",
+        "section": "typography"
+      },
+      {
+        "name": "The Margin Note Rule",
+        "body": "Monospace is only for short uppercase labels and metadata. Sentences are never set in mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Doesn't Float Rule",
+        "body": "Surfaces sit flat on the page at rest. A shadow appears only as a response to hover, never as decoration.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep Ember (#C44900) as the only saturated colour, and use Rust Ink (#A83E00) or Lamplight Ember (#E8742F) for links in running text.",
+      "**Do** set every heading of 36px or more in Merriweather at weight 300.",
+      "**Do** use Geist Mono only for short uppercase labels and metadata (12 to 13px).",
+      "**Do** separate content with 1px Ruled Line borders and space, not boxes and shadows.",
+      "**Do** use the expo ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`) for entrances and keep every animation behind `prefers-reduced-motion: no-preference`.",
+      "**Do** design every surface for both themes, using the theme tokens instead of raw hex values."
+    ],
+    "donts": [
+      "**Don't** add gradients, glows, big call-to-action blocks or hero illustrations; this is not a SaaS landing page.",
+      "**Don't** use neon colours on black or decorative code; dark mode is ink and sand, not a terminal.",
+      "**Don't** give cards a shadow at rest; the lift shadow is a hover response only.",
+      "**Don't** bold large headings or set sentences in mono.",
+      "**Don't** introduce a second accent hue."
+    ]
+  }
+}

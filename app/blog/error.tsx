@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect } from 'react';
+import { Button } from '@/components/ui/button';
+import { StatusPage } from '@/components/shared/status-page';
 
 export default function BlogError({
   error,
@@ -14,20 +16,15 @@ export default function BlogError({
   }, [error]);
 
   return (
-    <div className="container mx-auto px-4 py-12">
-      <div className="max-w-3xl mx-auto text-center space-y-4">
-        <h1 className="text-3xl font-bold">Blog is temporarily unavailable</h1>
-        <p className="text-muted-foreground">
-          We could not load this blog page right now.
-        </p>
-        <button
-          type="button"
-          onClick={reset}
-          className="inline-flex items-center rounded-md border px-4 py-2 text-sm font-medium hover:bg-accent"
-        >
-          Retry
-        </button>
-      </div>
-    </div>
+    <StatusPage
+      label="Error"
+      title="Blog is temporarily unavailable"
+      message="We could not load this blog page right now."
+      back={{ href: '/', text: 'Back to home' }}
+    >
+      <Button type="button" variant="outline" onClick={reset} className="w-fit">
+        Retry
+      </Button>
+    </StatusPage>
   );
 }

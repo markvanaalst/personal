@@ -12,7 +12,6 @@ import { BlogCategoryList } from '@/components/blog/blog-category-list';
 import { contentColumn } from '@/lib/site';
 import { pageMetadata } from '@/lib/metadata';
 import { JsonLd, breadcrumbSchema } from '@/lib/structured-data';
-import { cn } from '@/lib/utils';
 
 const blogDescription =
   'Articles by Mark van Aalst on AI, developer experience, documentation platforms, Sitecore, SXA and software engineering.';
@@ -53,12 +52,14 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
   );
 
   return (
-    <main className={cn(contentColumn, 'flex flex-col gap-6 pt-16 lg:pt-24')}>
+    <main className={contentColumn}>
       <JsonLd data={breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog' }])} />
-      <h1 className="sr-only">Blog</h1>
-      <BlogCategoryList />
+      <header className="flex flex-col gap-8 border-b border-border pt-24 pb-10">
+        <h1 className="text-[clamp(36px,6vw,56px)] leading-[1.1] font-light tracking-[-0.025em]">Blog</h1>
+        <BlogCategoryList />
+      </header>
 
-      <div className="w-full">
+      <div className="pt-12">
         <BlogList posts={paginatedPosts} />
 
         <Pagination
